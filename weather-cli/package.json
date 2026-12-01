@@ -1,0 +1,9 @@
+{
+  "name": "weather-cli",
+  "version": "1.0.0",
+  "description": "Консольное приложение для прогноза погоды на основе модуля http",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
